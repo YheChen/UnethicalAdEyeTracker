@@ -207,4 +207,4 @@ remaining, and FPS so you can see how a change in these values affects behaviour
 
 ## License
 
-Provided as a demonstration. See the repository for license details.
+Released under the [MIT License](LICENSE).
